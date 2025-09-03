@@ -1,0 +1,45 @@
+# Core AI and ML
+torch>=2.0.0
+transformers>=4.30.0
+sentence-transformers>=2.2.0
+chromadb>=0.4.0
+faiss-cpu>=1.7.4
+
+# LLM Integration
+ollama>=0.1.0
+requests>=2.31.0
+websockets>=11.0.0
+
+# Voice Processing
+openai-whisper>=20231117
+pyttsx3>=2.90
+sounddevice>=0.4.6
+numpy>=1.24.0
+
+# Image Generation
+Pillow>=10.0.0
+opencv-python>=4.8.0
+
+# Web Framework
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+
+# File Processing
+python-docx>=0.8.11
+PyPDF2>=3.0.0
+python-pptx>=0.6.21
+
+# Security Tools
+python-nmap>=0.7.1
+paramiko>=3.3.0
+
+# Utilities
+python-dotenv>=1.0.0
+loguru>=0.7.0
+pydantic>=2.5.0
+
+# Development
+pytest>=7.4.0
+black>=23.0.0
+flake8>=6.0.0

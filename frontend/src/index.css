@@ -1,0 +1,150 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom base styles */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-dark-950 text-slate-100;
+  }
+  
+  * {
+    @apply border-slate-700;
+  }
+}
+
+/* Custom component styles */
+@layer components {
+  .jarvis-panel {
+    @apply bg-dark-900/50 backdrop-blur-sm border border-slate-700/50 rounded-lg shadow-hologram;
+  }
+  
+  .jarvis-button {
+    @apply px-4 py-2 bg-jarvis-600 hover:bg-jarvis-500 text-white rounded-lg 
+           transition-all duration-200 font-medium shadow-neon-blue hover:shadow-neon-cyan
+           focus:outline-none focus:ring-2 focus:ring-jarvis-400 focus:ring-offset-2 focus:ring-offset-dark-900;
+  }
+  
+  .jarvis-button-secondary {
+    @apply px-4 py-2 bg-dark-700 hover:bg-dark-600 text-slate-200 rounded-lg 
+           transition-all duration-200 font-medium border border-slate-600
+           focus:outline-none focus:ring-2 focus:ring-slate-500 focus:ring-offset-2 focus:ring-offset-dark-900;
+  }
+  
+  .jarvis-input {
+    @apply px-3 py-2 bg-dark-800 border border-slate-600 rounded-lg text-slate-100
+           placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-jarvis-400 
+           focus:border-transparent transition-all duration-200;
+  }
+  
+  .jarvis-textarea {
+    @apply px-3 py-2 bg-dark-800 border border-slate-600 rounded-lg text-slate-100
+           placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-jarvis-400 
+           focus:border-transparent transition-all duration-200 resize-none;
+  }
+  
+  .jarvis-card {
+    @apply bg-dark-800/80 backdrop-blur-sm border border-slate-700/50 rounded-lg p-4
+           shadow-lg hover:shadow-xl transition-all duration-300;
+  }
+  
+  .jarvis-badge {
+    @apply px-2 py-1 text-xs font-medium rounded-full;
+  }
+  
+  .jarvis-badge-success {
+    @apply bg-green-900/50 text-green-300 border border-green-700/50;
+  }
+  
+  .jarvis-badge-warning {
+    @apply bg-yellow-900/50 text-yellow-300 border border-yellow-700/50;
+  }
+  
+  .jarvis-badge-error {
+    @apply bg-red-900/50 text-red-300 border border-red-700/50;
+  }
+  
+  .jarvis-badge-info {
+    @apply bg-blue-900/50 text-blue-300 border border-blue-700/50;
+  }
+  
+  .voice-radar {
+    @apply relative w-16 h-16;
+  }
+  
+  .voice-radar::before,
+  .voice-radar::after {
+    @apply absolute inset-0 rounded-full border-2 border-jarvis-400;
+    content: '';
+    animation: radar 2s ease-in-out infinite;
+  }
+  
+  .voice-radar::after {
+    animation-delay: 1s;
+  }
+  
+  .hologram-effect {
+    @apply relative overflow-hidden;
+  }
+  
+  .hologram-effect::before {
+    @apply absolute inset-0 bg-gradient-to-r from-transparent via-jarvis-400/20 to-transparent;
+    content: '';
+    animation: hologram 3s ease-in-out infinite;
+  }
+  
+  .typing-indicator {
+    @apply flex space-x-1;
+  }
+  
+  .typing-dot {
+    @apply w-2 h-2 bg-jarvis-400 rounded-full;
+    animation: typing 1.4s infinite ease-in-out;
+  }
+  
+  .typing-dot:nth-child(1) { animation-delay: -0.32s; }
+  .typing-dot:nth-child(2) { animation-delay: -0.16s; }
+  
+  @keyframes typing {
+    0%, 80%, 100% {
+      transform: scale(0.8);
+      opacity: 0.5;
+    }
+    40% {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+}
+
+/* Custom utility styles */
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-r from-jarvis-400 to-cyan-400 bg-clip-text text-transparent;
+  }
+  
+  .bg-gradient-radial {
+    background: radial-gradient(circle at center, rgba(0, 212, 255, 0.1) 0%, transparent 70%);
+  }
+  
+  .glass-effect {
+    @apply bg-white/5 backdrop-blur-md border border-white/10;
+  }
+  
+  .neon-glow {
+    box-shadow: 0 0 10px rgba(0, 212, 255, 0.5), 0 0 20px rgba(0, 212, 255, 0.3);
+  }
+  
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}

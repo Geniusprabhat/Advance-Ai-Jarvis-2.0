@@ -1,0 +1,42 @@
+{
+  "llm": {
+    "model": "llama3:8b",
+    "temperature": 0.7,
+    "max_tokens": 2048,
+    "top_p": 0.9,
+    "top_k": 40,
+    "repeat_penalty": 1.1
+  },
+  "sd": {
+    "model": "realistic-vision-v5.1",
+    "steps": 20,
+    "cfg_scale": 7.5,
+    "sampler": "DPM++ 2M Karras",
+    "width": 512,
+    "height": 512,
+    "batch_size": 1
+  },
+  "voice": {
+    "stt_model": "whisper-base",
+    "tts_model": "tts_models/en/ljspeech/tacotron2-DDC",
+    "wake_word": "jarvis",
+    "sample_rate": 16000,
+    "chunk_duration": 0.5
+  },
+  "research": {
+    "embedding_model": "all-MiniLM-L6-v2",
+    "chunk_size": 1000,
+    "chunk_overlap": 200,
+    "top_k": 5
+  },
+  "security": {
+    "allowed_networks": [
+      "127.0.0.1",
+      "192.168.0.0/16",
+      "10.0.0.0/8",
+      "172.16.0.0/12"
+    ],
+    "default_ports": "1-1000",
+    "scan_timeout": 300
+  }
+}
